@@ -1,0 +1,25 @@
+{
+  "name": "persona-md",
+  "owner": {
+    "name": "legostin",
+    "url": "https://github.com/legostin"
+  },
+  "metadata": {
+    "description": "PERSONA.md — open standard for portable AI user models",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "persona",
+      "source": "./",
+      "description": "Build, read, and update PERSONA.md — a portable, local-first AI user model.",
+      "version": "0.1.0",
+      "author": {
+        "name": "legostin"
+      },
+      "category": "productivity",
+      "keywords": ["persona", "user-model", "profile", "personalization", "local-first"],
+      "license": "MIT"
+    }
+  ]
+}

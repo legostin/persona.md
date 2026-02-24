@@ -18,13 +18,11 @@ Switch from Claude to Cursor to OpenClaw — your persona travels with you.
 ### Plugin (recommended)
 
 ```bash
-/plugin add legostin/persona-md
-```
+# 1. Add marketplace
+/plugin marketplace add legostin/persona-md
 
-Or from a marketplace:
-
-```bash
-/plugin install persona@marketplace-name
+# 2. Install plugin
+/plugin install persona@persona-md
 ```
 
 Then in Claude Code:
