@@ -5,6 +5,8 @@ description: >
   Use when the user asks to build their persona, update their profile,
   or when you need to understand the user better. Also triggers on
   "who am I", "build my profile", "update persona", "my persona".
+license: MIT
+compatibility: Claude Code 1.0+
 ---
 
 # PERSONA.md Skill

@@ -1,0 +1,21 @@
+{
+  "name": "persona",
+  "version": "0.1.0",
+  "description": "Build, read, and update PERSONA.md — a portable, local-first AI user model. Describes how you think, work, and what matters to you.",
+  "author": {
+    "name": "legostin",
+    "url": "https://github.com/legostin/persona-md"
+  },
+  "homepage": "https://github.com/legostin/persona-md",
+  "repository": "https://github.com/legostin/persona-md",
+  "license": "MIT",
+  "keywords": [
+    "persona",
+    "user-model",
+    "profile",
+    "personalization",
+    "portable",
+    "local-first",
+    "agent-agnostic"
+  ]
+}

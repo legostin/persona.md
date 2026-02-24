@@ -13,25 +13,35 @@ You own it. It lives on your machine. Any AI agent can read it.
 
 Switch from Claude to Cursor to OpenClaw — your persona travels with you.
 
-## Quick Start (Claude Code)
+## Install (Claude Code)
+
+### Plugin (recommended)
 
 ```bash
-# Install the skill
-git clone https://github.com/user/persona-md.git /tmp/persona-md
-cp -r /tmp/persona-md/skill/ ~/.claude/skills/persona/
-cp -r /tmp/persona-md/commands/ ~/.claude/commands/persona/
+/plugin add legostin/persona-md
+```
 
-# In Claude Code:
+Or from a marketplace:
+
+```bash
+/plugin install persona@marketplace-name
+```
+
+Then in Claude Code:
+
+```
 /persona:build L2
 ```
 
 Claude analyzes your conversation patterns and generates a profile.
 You review it, edit, confirm. Done.
 
-## One-liner Install
+### Manual
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/user/persona-md/main/install.sh | bash
+git clone https://github.com/legostin/persona-md.git /tmp/persona-md
+cp -r /tmp/persona-md/skills/persona/ ~/.claude/skills/persona/
+cp -r /tmp/persona-md/commands/ ~/.claude/commands/persona/
 ```
 
 ## Commands
@@ -70,9 +80,29 @@ Read ~/.persona/PERSONA.md for user context.
 
 That's it. Next session, Claude knows you.
 
+## Plugin Structure
+
+```
+persona-md/
+├── .claude-plugin/
+│   └── plugin.json          # plugin manifest
+├── skills/
+│   └── persona/
+│       ├── SKILL.md         # main skill
+│       └── references/
+│           └── SPEC.md      # format specification
+├── commands/
+│   ├── build.md             # /persona:build
+│   ├── show.md              # /persona:show
+│   └── update.md            # /persona:update
+├── README.md
+├── LICENSE
+└── CHANGELOG.md
+```
+
 ## Works with
 
-- **Claude Code** — native skill (this repo)
+- **Claude Code** — native plugin (this repo)
 - **Cursor** — add to `.cursorrules`
 - **OpenClaw** — install as AgentSkill (coming soon)
 - **Codex** — add to `AGENTS.md` instructions
@@ -132,7 +162,7 @@ language: "en"
 
 ## Spec
 
-Full specification: [SPEC.md](./SPEC.md)
+Full specification: [SPEC.md](./skills/persona/references/SPEC.md)
 
 ## Contributing
 
